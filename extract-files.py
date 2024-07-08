@@ -139,6 +139,11 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
     'odm/lib64/libmiface.so': blob_fixup()
         .call(blob_fixup_miface_weak_nonsecure),
+    (
+        'vendor/etc/media_codecs_canoe_sku2.xml',
+        'vendor/etc/media_codecs_canoe_v2.xml',
+    ): blob_fixup()
+        .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|google_video).*\n', ''),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
