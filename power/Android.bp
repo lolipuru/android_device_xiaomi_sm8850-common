@@ -1,3 +1,8 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
 cc_library_static {
     name: "libpowermode-ext-xiaomi",
     defaults: ["android.hardware.power-ndk_shared"],
