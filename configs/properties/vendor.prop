@@ -177,6 +177,7 @@ persist.sys.fuse.passthrough.enable=true
 persist.backup.ntpServer=0.pool.ntp.org
 
 # Graphics
+debug.renderengine.backend=skiavkthreaded
 debug.egl.hw=0
 debug.graphics.game_default_frame_rate.disabled=1
 debug.mdpcomp.logs=0
