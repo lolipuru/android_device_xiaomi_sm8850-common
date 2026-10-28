@@ -195,6 +195,8 @@ DEVICE_MANIFEST_CANOE_FILES := \
     $(COMMON_PATH)/configs/vintf/manifest_xiaomi.xml \
     $(COMMON_PATH)/configs/vintf/manifest_canoe.xml
 
+ODM_MANIFEST_FILES += $(COMMON_PATH)/configs/vintf/bluetooth_audio.xml
+
 # WiFi
 BOARD_WLAN_DEVICE := qcwcn
 BOARD_HOSTAPD_DRIVER := NL80211
