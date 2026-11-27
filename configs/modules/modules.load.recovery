@@ -396,3 +396,5 @@ videocc-chora.ko
 wcd_usbss_i2c.ko
 zram.ko
 zsmalloc.ko
+qts.ko
+xiaomi_touch.ko
