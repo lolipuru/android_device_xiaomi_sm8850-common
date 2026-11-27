@@ -538,6 +538,16 @@
             "ResetOnInit": true
         },
         {
+            "Name": "sysClassKgslKgsl3d0MinClockMhz",
+            "Path": "/sys/class/kgsl/kgsl-3d0/min_clock_mhz",
+            "Values": [
+                "160",
+                "342"
+            ],
+            "DefaultIndex": 0,
+            "ResetOnInit": true
+        },
+        {
             "Name": "sysDevicesSystemCpuBusDcvsDdrBoostFreq",
             "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/boost_freq",
             "Values": [
@@ -1222,6 +1232,12 @@
             "Node": "devCpusetSystemBackgroundCpus",
             "Value": "7",
             "Duration": 1000
+        },
+        {
+            "PowerHint": "EXPENSIVE_RENDERING",
+            "Node": "sysClassKgslKgsl3d0MinClockMhz",
+            "Value": "342",
+            "Duration": 0
         }
     ]
 }
