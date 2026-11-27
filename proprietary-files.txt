@@ -126,13 +126,9 @@ vendor/etc/vintf/manifest/Manifest_IListenSoundModel.xml
 vendor/etc/vintf/manifest/Manifest_IPAL.xml
 vendor/etc/vintf/manifest/Manifest_IPALEventNotifier.xml
 vendor/etc/vintf/manifest/qasr_vintf.xml
-vendor/etc/vintf/manifest/soundtrigger.qti.xml
-vendor/lib64/customva_plugin.so
-vendor/lib64/hotword_plugin.so
 vendor/lib64/hw/libaudiocorehal.default.so;DISABLE_DEPS;REQUIRED=manifest_audiocorehal_default.xml
 vendor/lib64/hw/libaudiocorehal.qti.so;DISABLE_DEPS
 vendor/lib64/hw/libaudioeffecthal.qti.so;DISABLE_DEPS;REQUIRED=audioeffectservice_qti.xml
-vendor/lib64/hw/libsoundtriggerhal.qti.so
 vendor/lib64/lib_lvacfs.so
 vendor/lib64/libadm.so
 vendor/lib64/libar-acdb.so
@@ -221,7 +217,6 @@ vendor/lib64/libtiantongpal.so
 vendor/lib64/libultrasound_notify.so
 vendor/lib64/libvui_utils.so
 vendor/lib64/libxlog.so
-vendor/lib64/sva_plugin.so
 vendor/lib64/vendor.qti.hardware.qasr-V3-ndk.so
 
 # Audio Config
