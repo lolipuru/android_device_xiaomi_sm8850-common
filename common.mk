@@ -56,7 +56,8 @@ PRODUCT_PACKAGES += \
     audio.bluetooth.default \
     audio.primary.default \
     audio.r_submix.default \
-    audio.usb.default
+    audio.usb.default \
+    libsoundtriggerhal.qti
 
 PRODUCT_PACKAGES += \
     android.hardware.audio.core-V2-ndk.vendor \
@@ -83,7 +84,10 @@ PRODUCT_PACKAGES += \
     libreverbaidl \
     libvisualizeraidl \
     qti-audio-types-aidl-V1-ndk.vendor \
-    qtiaudiohalvendorextn
+    qtiaudiohalvendorextn \
+    customva_plugin \
+    hotword_plugin \
+    sva_plugin
 
 PRODUCT_PACKAGES += \
     libagm_compress_plugin \
