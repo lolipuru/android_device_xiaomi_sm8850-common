@@ -751,6 +751,9 @@ on property:vendor.hardware.wlan.runsniffer.circular=start
 # adapt wifi cit tool end
 
 # Enable WLAN SSR recovery
+on boot && property:persist.vendor.ssr.restart_level=ALL_ENABLE
+    write /sys/kernel/cnss/recovery 3
+
 on property:persist.vendor.ssr.restart_level=ALL_ENABLE
     write /sys/kernel/cnss/recovery 3
 
