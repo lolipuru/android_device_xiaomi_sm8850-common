@@ -141,7 +141,9 @@ blob_fixups: blob_fixups_user_type = {
         .call(blob_fixup_miface_weak_nonsecure),
     (
         'vendor/etc/media_codecs_canoe_sku2.xml',
+        'vendor/etc/media_codecs_canoe_sku3.xml',
         'vendor/etc/media_codecs_canoe_v2.xml',
+        'vendor/etc/media_codecs_canoe_v3.xml',
     ): blob_fixup()
         .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|google_video).*\n', ''),
     'vendor/etc/vintf/manifest/c2_manifest_vendor.xml': blob_fixup()
