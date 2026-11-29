@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from Xiaomi 17 Pro Max (OS4.0.0.20.XPBCNXM). 
+## are from Xiaomi 17 Pro Max (OS4.0.6.0.XPBCNXM). 
 
 # libmialgo.so and libcamxcommonutils are on device specific
 
@@ -1084,7 +1084,6 @@ odm/lib64/libteecli.so
 
 # Media
 system_ext/lib64/libmmosal.so
-system_ext/lib64/libmmparser_lite.so
 vendor/bin/hw/qconfigservice
 vendor/bin/hw/vendor.qti.media.c2@1.0-service
 vendor/bin/init.qti.media.sh
