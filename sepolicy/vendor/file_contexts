@@ -187,6 +187,9 @@
 # UWB
 /(odm|vendor|system/vendor)/bin/hw/android\.hardware\.uwb@service-qti u:object_r:hal_uwb_default_exec:s0
 
+# Vibrator
+/vendor/bin/hw/android\.hardware\.vibrator-service\.xiaomi.cs40l26 u:object_r:hal_vibrator_default_exec:s0
+
 # WLAN
 /data/vendor/mac_addr(/.*)? u:object_r:vendor_mac_vendor_data_file:s0
 /data/vendor/mbnconfig(/.*)? u:object_r:vendor_firmware_data_file:s0

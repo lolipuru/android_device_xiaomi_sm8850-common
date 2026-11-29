@@ -1,0 +1,28 @@
+service vendor.vibrator.xiaomi.cs40l26 /vendor/bin/hw/android.hardware.vibrator-service.xiaomi.cs40l26
+    class hal
+    user system
+    group system input audio
+
+on late-fs
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input0/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input0/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input1/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input1/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input2/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input2/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input3/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input3/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input4/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input4/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input5/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input5/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input6/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input6/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input7/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input7/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input8/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input8/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input9/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input9/calibration/f0_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input10/calibration/redc_stored
+    chown system system /sys/bus/i2c/drivers/cs40l26/13-0043/input/input10/calibration/f0_stored

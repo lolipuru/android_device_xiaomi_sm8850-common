@@ -454,6 +454,9 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_COPY_FILES += \
     vendor/qcom/opensource/vibrator/excluded-input-devices.xml:$(TARGET_COPY_OUT_VENDOR)/etc/excluded-input-devices.xml
+else
+PRODUCT_PACKAGES += \
+    android.hardware.vibrator-service.xiaomi.cs40l26
 endif
 
 # WiFi
