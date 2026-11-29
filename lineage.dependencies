@@ -1,0 +1,22 @@
+[
+  {
+    "type": "kernel",
+    "version": "6.12"
+  },
+  {
+    "repository": "android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi"
+  },
+  {
+    "repository": "android_kernel_xiaomi_sm8850",
+    "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850"
+  },
+  {
+    "repository": "android_kernel_xiaomi_sm8850-devicetrees",
+    "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-devicetrees"
+  },
+  {
+    "repository": "android_kernel_xiaomi_sm8850-modules",
+    "target_path": "kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-modules"
+  }
+]
