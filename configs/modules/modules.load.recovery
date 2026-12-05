@@ -346,7 +346,6 @@ rproc_qcom_common.ko
 rtc-pm8xxx.ko
 sc7601.ko
 sc8581.ko
-sc96281_comp.ko
 sched-walt.ko
 sdhci-msm.ko
 secure_buffer.ko
