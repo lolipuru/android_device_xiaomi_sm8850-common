@@ -185,7 +185,6 @@ msm-mmrm.ko
 mtdoops.ko
 nb7vpq904m.ko
 nvmem_qfprom.ko
-nxp-nci.ko
 panel_event_notifier.ko
 pci_phy_access.ko
 pci-msm-drv.ko
@@ -296,7 +295,6 @@ rmnet_wlan.ko
 rproc_qcom_common.ko
 sc7601.ko
 sc8581.ko
-sc96281_comp.ko
 sdca_registers_dlkm.ko
 simple_amp_dlkm.ko
 slc_mpam.ko
