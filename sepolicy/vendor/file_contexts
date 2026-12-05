@@ -137,6 +137,10 @@
 /sys/devices/platform/soc/4080000\.remoteproc-mss/remoteproc/remoteproc[0-9]+/coredump u:object_r:vendor_sysfs_ssr_toggle:s0
 /sys/devices/platform/soc/a3380000\.remoteproc-soccp/remoteproc/remoteproc[0-9]+/coredump u:object_r:vendor_sysfs_ssr_toggle:s0
 
+# Strongbox
+/odm/bin/hw/android\.hardware\.security\.keymint-service\.strongbox-thales u:object_r:vendor_hal_keymint_strongbox_exec:s0
+/odm/bin/hw/android\.hardware\.weaver-service\.thales                     u:object_r:vendor_hal_weaver_default_exec:s0
+
 # Thermal
 /(vendor|system/vendor)/bin/mi_thermald u:object_r:mi_thermald_exec:s0
 /data/vendor/thermal(/.*)? u:object_r:thermal_data_file:s0
