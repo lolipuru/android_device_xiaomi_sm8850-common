@@ -208,9 +208,7 @@ pmic-glink-debug.ko
 q6_dlkm.ko
 q6_notifier_dlkm.ko
 q6_pdr_dlkm.ko
-qca_cld3_kiwi_v2.ko
 qca_cld3_peach_v2.ko
-qca_cld3_wcn7750.ko
 qce50_dlkm.ko
 qcedev-mod_dlkm.ko
 qcom_adsp_pd_protocol.ko
