@@ -757,6 +757,11 @@ vendor/lib64/libswspatializeraidl_ext.so;DISABLE_DEPS
 vendor/lib64/vendor.dolby.dms-V1-ndk.so
 vendor/lib64/libdolbyencoderprocessor.so
 
+# Dolby (Vision)
+odm/bin/hw/dvs-aidl-service
+odm/etc/init/dvs-aidl-service.rc
+odm/etc/vintf/manifest/dvs-aidl-service.xml
+
 # DPM
 system_ext/framework/com.qti.dpmframework.jar
 system_ext/framework/dpmapi.jar
