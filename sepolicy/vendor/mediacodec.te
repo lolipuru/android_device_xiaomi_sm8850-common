@@ -1,0 +1,3 @@
+hal_client_domain(mediacodec, dvs_aidl)
+hal_client_domain(mediacodec, vendor_hal_qspmhal)
+hal_client_domain(mediacodec, vendor_hal_unsignedhexlp)
