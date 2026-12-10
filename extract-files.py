@@ -148,6 +148,11 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|google_video).*\n', ''),
     'vendor/etc/vintf/manifest/c2_manifest_vendor.xml': blob_fixup()
         .regex_replace(r'(\s*)(<name>android.hardware.media.c2</name>)(?:\s*<version>\d+</version>)?', r'\1\2\1<version>2</version>'),
+    'vendor/etc/audio/sku_canoe/audio_effects_config.xml': blob_fixup()
+        .regex_replace(
+            r'(<apply effect="dlb_music_listener"/>)',
+            r'<!-- \1 -->',
+        ),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
