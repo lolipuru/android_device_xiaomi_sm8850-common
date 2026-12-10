@@ -72,6 +72,7 @@
 /vendor/bin/hw/android\.hardware\.dumpstate-service.xiaomi u:object_r:hal_dumpstate_impl_exec:s0
 
 # Dolby
+/(odm|vendor/odm)/bin/hw/dvs-aidl-service u:object_r:dvs_aidl_default_exec:s0
 /vendor/bin/hw/vendor\.dolby\.dms\.service u:object_r:hal_aidl_dms_default_exec:s0
 /vendor/bin/hw/vendor\.dolby\.media\.c2-default-service-dax u:object_r:mediacodec_exec:s0
 
