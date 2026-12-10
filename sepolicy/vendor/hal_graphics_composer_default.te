@@ -2,6 +2,8 @@ type vendor_hal_hwcextension_xiaomi_service, hal_service_type, protected_service
 type vendor_miclstc_service, vndservice_manager_type;
 type vendor_mistcdisplay_service, vndservice_manager_type;
 
+hal_client_domain(hal_graphics_composer_default, dvs_aidl)
+
 get_prop(hal_graphics_composer, vendor_displayfeature_prop)
 get_prop(hal_graphics_composer_default, vendor_displayfeature_prop)
 get_prop(hal_graphics_composer_default, vendor_fp_prop)
