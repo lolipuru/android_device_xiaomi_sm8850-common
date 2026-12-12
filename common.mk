@@ -66,7 +66,7 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.core.sounddose-V3-ndk.vendor \
     android.media.audio.common.types-V4-ndk.vendor \
     libalsautilsv2.vendor \
-    libaudio_aidl_conversion_common_ndk.vendor \
+    libaudio_aidl_conversion_common_ndk \
     libaudioutils_shim \
     libbluetooth_audio_session_aidl_shim \
     libmediautils_vendor.vendor \
