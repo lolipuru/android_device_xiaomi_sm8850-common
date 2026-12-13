@@ -142,6 +142,7 @@
 # Strongbox
 /odm/bin/hw/android\.hardware\.security\.keymint-service\.strongbox-thales u:object_r:vendor_hal_keymint_strongbox_exec:s0
 /odm/bin/hw/android\.hardware\.weaver-service\.thales                     u:object_r:vendor_hal_weaver_default_exec:s0
+/vendor/bin/hw/android\.hardware\.weaver2-service\.nxp u:object_r:vendor_hal_weaver_default_exec:s0
 
 # Thermal
 /(vendor|system/vendor)/bin/mi_thermald u:object_r:mi_thermald_exec:s0
