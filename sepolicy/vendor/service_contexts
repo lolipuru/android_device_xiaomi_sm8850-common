@@ -18,7 +18,6 @@ vendor.xiaomi.hardware.displayfeature_aidl.IDisplayFeature/default       u:objec
 
 # Dolby
 android.hardware.media.c2.IComponentStore/default9                   u:object_r:hal_codec2_service:s0
-vendor.dolby.dms.IDms/default    u:object_r:hal_aidl_dms_service:s0
 vendor.dolby.dvs.IDvs/default u:object_r:dvs_aidl_service:s0
 
 # Face

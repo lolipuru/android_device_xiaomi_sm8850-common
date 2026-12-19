@@ -18,13 +18,10 @@ attribute vendor_hal_displayfeature_xiaomi_server;
 attribute vendor_hal_displayfeature_xiaomi_client;
 
 # Dolby
-attribute hal_aidl_dms;
 attribute dvs_aidl_client;
 attribute dvs_aidl_server;
 
 attribute dvs_aidl;
-attribute hal_aidl_dms_client;
-attribute hal_aidl_dms_server;
 
 # Hypsys
 attribute hal_hypsys_vendor_service_client;
