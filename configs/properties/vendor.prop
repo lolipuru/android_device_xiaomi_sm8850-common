@@ -146,14 +146,8 @@ vendor.gralloc.enable_snapalloc=1
 ro.vendor.displayfeature.dump=true
 
 # Dolby
-persist.vendor.audio.effectimplenter=dolby
 persist.vendor.audio.spatializer.enable=false
-ro.vendor.audio.dolby.dax.support=true
-ro.vendor.audio.dolby.dax.version=DAX3_3.14.0.0_r1
-ro.vendor.audio.dolby.surround.enable=true
 ro.vendor.audio.dolby.vision.support=true
-ro.vendor.dolby.dax.version=DAX3_3.14.0.0_r1
-vendor.audio.dolby.control.support=true
 
 # DPM
 persist.vendor.dpm.vndr.feature=1
