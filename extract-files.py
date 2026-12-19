@@ -146,6 +146,10 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/media_codecs_canoe_v3.xml',
     ): blob_fixup()
         .regex_replace('.*media_codecs_(google_audio|google_c2|google_telephony|google_video).*\n', ''),
+    'vendor/etc/audio/sku_canoe/audio_effects_config.xml': blob_fixup()
+        .regex_replace(r'[ \t]*<!--DOLBY (?:DAP|SPATIALIZER|GAME|END)-->\n', '')
+        .regex_replace(r'[ \t]*<library name="(?:dap_hw|dvl|spatializer|gamedap)"[^>]*/>\n', '')
+        .regex_replace(r'[ \t]*<effect name="(?:dap_hw|dlb_\w+|spatializer|gamedap)"[^>]*/>\n', ''),
     'vendor/etc/vintf/manifest/c2_manifest_vendor.xml': blob_fixup()
         .regex_replace(r'(\s*)(<name>android.hardware.media.c2</name>)(?:\s*<version>\d+</version>)?', r'\1\2\1<version>2</version>'),
 }  # fmt: skip

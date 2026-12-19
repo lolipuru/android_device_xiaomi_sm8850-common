@@ -170,7 +170,6 @@ vendor/lib64/libdev_tiantongrx.so
 vendor/lib64/libdev_tiantongtx.so
 vendor/lib64/libdev_ultrasound.so
 vendor/lib64/libdev_usb.so
-vendor/lib64/libdlbpreg.so
 vendor/lib64/liblvacfs_wrapper.so
 vendor/lib64/liblx-ar_util.so
 vendor/lib64/liblx-osal.so
@@ -238,8 +237,6 @@ vendor/etc/kvh2xml.xml
 vendor/etc/usecaseKvManager.xml
 
 # Audio FX modules
-vendor/lib64/soundfx/libdlbvolaidl.so;DISABLE_DEPS
-vendor/lib64/soundfx/libhwdapaidl.so;DISABLE_DEPS
 vendor/lib64/soundfx/liblvacfsprocessingaidl.so;DISABLE_DEPS
 vendor/lib64/soundfx/libmiwndnsprocessingaidl.so;DISABLE_DEPS
 vendor/lib64/soundfx/libqcompostprocbundle.so;DISABLE_DEPS
@@ -249,8 +246,6 @@ vendor/lib64/soundfx/libquasar.so;DISABLE_DEPS
 vendor/lib64/soundfx/libspatializer_aosp_aidl_fourchannel.so;DISABLE_DEPS
 vendor/lib64/soundfx/libspatializer_aosp_aidl_multichannel.so;DISABLE_DEPS
 vendor/lib64/soundfx/libspatializer_aosp_aidl_sve.so;DISABLE_DEPS
-vendor/lib64/soundfx/libswgamedapaidl.so;DISABLE_DEPS
-vendor/lib64/soundfx/libswspatializeraidl.so;DISABLE_DEPS
 vendor/lib64/soundfx/libvolumelistener.so;DISABLE_DEPS
 
 # AVF
@@ -733,34 +728,20 @@ vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature_aidl-service.xml
 vendor/lib64/libdfintf.so
 vendor/lib64/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so
 
-# Dolby
-vendor/bin/hw/vendor.dolby.dms.service
-vendor/etc/init/dms-service.rc
-vendor/etc/vintf/manifest/dms-service.xml
-vendor/lib64/libcodec2_soft_ac4dec.so
-vendor/lib64/libcodec2_soft_ddpdec.so
-vendor/lib64/libdapparamstorage.so
-vendor/lib64/libdeccfg.so
-vendor/lib64/libdlbdsservice.so
-vendor/lib64/libdmshal.so
+# Dolby (Vision)
+odm/bin/hw/dvs-aidl-service
+odm/etc/init/dvs-aidl-service.rc
+odm/etc/vintf/manifest/dvs-aidl-service.xml
 vendor/lib64/libdolbyclstc.so
 vendor/lib64/libdolbydecoderprocessor.so
 vendor/lib64/libdolbyeglcore.so
+vendor/lib64/libdolbyencoderprocessor.so
 vendor/lib64/libdolbyottcameracontrol.so
 vendor/lib64/libdolbyproxyandroid.so
 vendor/lib64/libdolbyui.so
 vendor/lib64/libqcodec2_dolbydecoderfilter.so
 vendor/lib64/libqcodec2_dolbyencoderfilter.so
 vendor/lib64/libqcodec2_dolbyenhancementfilter.so
-vendor/lib64/libspatializerparamstorage.so
-vendor/lib64/libswspatializeraidl_ext.so;DISABLE_DEPS
-vendor/lib64/vendor.dolby.dms-V1-ndk.so
-vendor/lib64/libdolbyencoderprocessor.so
-
-# Dolby (Vision)
-odm/bin/hw/dvs-aidl-service
-odm/etc/init/dvs-aidl-service.rc
-odm/etc/vintf/manifest/dvs-aidl-service.xml
 
 # DPM
 system_ext/framework/com.qti.dpmframework.jar
