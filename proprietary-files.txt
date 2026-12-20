@@ -944,7 +944,10 @@ vendor/lib64/vendor.qti.hardware.hexlp-V2-ndk.so
 
 # IMS
 system_ext/app/ImsDataChannelService/ImsDataChannelService.apk
+system_ext/bin/imsvtdaemon
+system_ext/etc/init/imsvtdaemon.rc
 system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml
+system_ext/etc/seccomp_policy/imsvtdaemon.policy
 system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml
 system_ext/etc/sysconfig/qti_whitelist_system_ext.xml
 system_ext/framework/vendor.qti.ims.connection-V1.0-java.jar
@@ -977,6 +980,7 @@ system_ext/lib64/vendor.qti.ImsRtpService-V1-ndk.so
 system_ext/lib64/vendor.qti.ImsRtpService-V2-ndk.so
 system_ext/lib64/vendor.qti.imsrtpservice@3.0.so
 system_ext/lib64/vendor.qti.imsrtpservice@3.1.so
+system_ext/lib64/vendor.qti.ImsVtService-ndk.so
 system_ext/priv-app/ims/ims.apk;REQUIRED=QtiTelephonyCompat
 vendor/bin/ims_rtp_daemon
 vendor/bin/ims-dataservice-daemon
