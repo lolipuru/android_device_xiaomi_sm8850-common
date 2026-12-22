@@ -144,7 +144,6 @@ mca_qcom_subpmic_proxy.ko
 mca_qcom_sysfs.ko
 mca_quick_wireless.ko
 mca_smart_charge.ko
-mca_soc_limit.ko
 mca_strategy_buckchg.ko
 mca_strategy_class.ko
 mca_strategy_fg_class.ko
@@ -293,7 +292,6 @@ rmnet_sch.ko
 rmnet_shs.ko
 rmnet_wlan.ko
 rproc_qcom_common.ko
-sc7601.ko
 sc8581.ko
 sdca_registers_dlkm.ko
 simple_amp_dlkm.ko
