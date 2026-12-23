@@ -86,9 +86,10 @@ class XiaomiSM8850UdfpsHander : public UdfpsHandler {
     }
 
     void setFingerDown(bool pressed) {
-        if (pressed) {
+        if (pressed)
             mDevice->extCmd(mDevice, COMMAND_FOD_PRESS_STATUS, PARAM_FOD_PRESSED);
-        }
+        else
+            mDevice->extCmd(mDevice, COMMAND_FOD_PRESS_STATUS, PARAM_FOD_RELEASED);
     }
 };
 
