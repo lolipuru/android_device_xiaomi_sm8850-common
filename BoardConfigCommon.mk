@@ -142,6 +142,13 @@ TARGET_SYSTEM_PROP += $(COMMON_PATH)/configs/properties/system.prop
 TARGET_SYSTEM_EXT_PROP += $(COMMON_PATH)/configs/properties/system_ext.prop
 TARGET_VENDOR_PROP += $(COMMON_PATH)/configs/properties/vendor.prop
 
+ifneq ($(TARGET_IS_TABLET),true)
+TARGET_ODM_PROP += $(COMMON_PATH)/configs/properties/odm_phone.prop
+TARGET_SYSTEM_PROP += $(COMMON_PATH)/configs/properties/system_phone.prop
+TARGET_SYSTEM_EXT_PROP += $(COMMON_PATH)/configs/properties/system_ext_phone.prop
+TARGET_VENDOR_PROP += $(COMMON_PATH)/configs/properties/vendor_phone.prop
+endif
+
 # Recovery
 BOARD_EXCLUDE_KERNEL_FROM_RECOVERY_IMAGE := true
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
@@ -150,7 +157,9 @@ TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 
 # RIL
+ifneq ($(TARGET_IS_TABLET),true)
 ENABLE_VENDOR_RIL_SERVICE := true
+endif
 
 # Sepolicy
 include device/qcom/sepolicy_vndr/SEPolicy.mk

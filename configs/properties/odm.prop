@@ -91,26 +91,11 @@ sys.displayfeature.entry.enable=true
 # DRM
 vendor.wv.oemcrypto.debug.enable_prov40=true
 
-# Fingerprint
-persist.vendor.fingerprint.type=udfps
-
 # FW Detect
 ro.vendor.qti.va_odm.support=1
 
 # Graphics
 debug.sf.set_idle_timer_ms=1100
-
-# NFC
-ro.vendor.nfc.repair=1
-ro.vendor.nfc.dispatch_optim=2
-ro.vendor.nfc.disable.i2c=false
-ro.vendor.se.info=18-1010212
-ro.vendor.nfc.wallet_fusion=1
-ro.vendor.nfc.debounce_field_on=1
-ro.vendor.nfc.field_on_debounce=800
-
-# Radio
-ro.telephony.default_network=33,33
 
 # SSR
 persist.vendor.ssr.restart_level=ALL_ENABLE
