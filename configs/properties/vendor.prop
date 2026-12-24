@@ -74,7 +74,7 @@ ro.vendor.qtvm.auto.start=oemvm
 vendor.xiaomi.oemvm.version=20250715
 
 # Bluetooth
-bluetooth.core.le_audio.codec_extension_aidl.enabled=false
+bluetooth.core.le_audio.codec_extension_aidl.enabled=true
 bluetooth.device.class_of_device=90,2,12
 bluetooth.profile.asha.central.enabled=true
 bluetooth.profile.bap.broadcast.assist.enabled=true

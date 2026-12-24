@@ -280,6 +280,9 @@ vendor/etc/init/hw/init.batterysecret.rc
 
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth@aidl-service-qti
+vendor/etc/aidl/le_audio/aidl_default_audio_set_configurations_qti.json
+vendor/etc/aidl/le_audio/aidl_default_audio_set_scenarios_qti.json
+vendor/etc/aidl/le_audio/aidl_default_vendor_audio_set_scenarios_qti.json
 vendor/etc/init/android.hardware.bluetooth@aidl-service-qti-debug.rc:vendor/etc/init/android.hardware.bluetooth@aidl-service-qti.rc
 vendor/etc/vintf/manifest/bcs-ranging.xml
 vendor/etc/vintf/manifest/bluetooth_hci.xml
