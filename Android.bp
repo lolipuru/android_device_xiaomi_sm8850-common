@@ -35,3 +35,12 @@ mkdir {
     dir: "modem_firmware",
     vendor: true,
 }
+
+prebuilt_etc {
+    name: "aidl_audio_set_configurations_bfbs_qti",
+    src: "//vendor/xiaomi/sm8850-common:proprietary_le_audio_set_configurations_bfbs",
+    filename: "aidl_audio_set_configurations.bfbs",
+    relative_install_path: "aidl/le_audio",
+    overrides: ["aidl_audio_set_configurations_bfbs"],
+    vendor: true,
+}
